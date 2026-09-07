@@ -1,4 +1,13 @@
-"""Python implementation of the SAFE PNS prediction model."""
+"""Python implementation of the SAFE PNS prediction model.
+
+A port of the SAFE PNS prediction MATLAB code by Filip Szczepankiewicz and
+Thomas Witzel (https://github.com/filip-szczepankiewicz/safe_pns_prediction),
+with NumPy/SciPy and Numba backends added.
+
+Copyright (c) 2018, Filip Szczepankiewicz and Thomas Witzel
+Copyright (c) 2025, Marco Barbieri
+Released under the BSD 3-Clause License; see LICENSE.
+"""
 
 from .hardware import (
     AxisHardware,

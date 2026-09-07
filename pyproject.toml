@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pysafe-pns-prediction"
+version = "0.1.0"
+description = "Python port of the SAFE PNS prediction model, with NumPy/SciPy and Numba backends"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Marco Barbieri" },
+]
+keywords = ["MRI", "PNS", "SAFE", "gradient", "peripheral nerve stimulation"]
+classifiers = [
+  "License :: OSI Approved :: BSD License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+  "numpy",
+  "scipy",
+]
+
+[project.optional-dependencies]
+numba = ["numba"]
+plot = ["matplotlib"]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/barma7/PySAFE_pns_prediction"
+"Original MATLAB implementation" = "https://github.com/filip-szczepankiewicz/safe_pns_prediction"
+
+[tool.setuptools.packages.find]
+include = ["safe_pns_prediction*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

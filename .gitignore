@@ -1,2 +1,12 @@
-/__pycache__/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
 
+# Scanner hardware specifications are confidential and must never be committed.
+*.asc
